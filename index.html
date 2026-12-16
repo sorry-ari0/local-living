@@ -124,6 +124,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <div>
     <h2>Rooted in Topanga, working well beyond it</h2>
     <p>We are a small, local practice. We would rather sit at your counter for an afternoon than send you a slide deck.</p>
+    <p>Founded by Ari Fomalont, a UC Berkeley graduate in Political Science and Business Administration and second place winner at China's Young Maker entrepreneurship competition.</p>
   </div>
   <div id="works"></div>
 </div></section>
@@ -149,7 +150,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <p><strong>Ari Fomalont</strong><br>Local Living LLC, Topanga, California</p>
     <p>afomalont@gmail.com</p>
     <a class="btn" href="mailto:afomalont@gmail.com?subject=Local%20Living">Email Ari</a>
-    <p style="margin-top:18px"><a href="https://www.linkedin.com/in/arifomalont">LinkedIn</a></p>
+    <p style="margin-top:18px"><a href="https://www.linkedin.com/in/ari-fomalont">LinkedIn</a></p>
   </div>
 </div></section>
 </main>
@@ -176,7 +177,9 @@ const steps=[
 const works=[
   ["Topanga Chamber of Commerce","Working with the Chamber and its member businesses to help the canyon's small businesses get ready for AI.","https://topangachamber.org"],
   ["Small and medium companies in Chicago","AEO and web development work for growing companies in the Chicago area.",""],
-  ["JellyJelly","Working with the cofounder of Venmo on JellyJelly, a new social media platform.",""]
+  ["JellyJelly","Head of Marketing Strategy for the social platform from Venmo cofounder Iqram Magdon-Ismail: a go-to-market that reached a $450M ecosystem market cap and 30,000+ organic downloads.",""],
+  ["Healthcare technology","Technical project management at Epic Systems, running large IT implementations for major hospital systems.",""],
+  ["Generative AI research","Lead author on a joint study with IBM exploring the future of generative AI.",""]
 ];
 const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 document.getElementById('svc').innerHTML=svc.map(([t,d])=>`<div class="svc"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('');
